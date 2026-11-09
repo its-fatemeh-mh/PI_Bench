@@ -1,0 +1,11 @@
+Benchmark,Behavior Metric Variation,Correlation,Comparison,Preparation and Setup,Personal Data Grounded Advice,Data Quality,Total,Note
+DM-Bench,135000,135000,1,0,90000,0,360001,Task 1 is maninly variation type of questions but there are comparsion and correlation variants in templates as well. Number of questions generated based on each template is unkown and all of these types fall into reflection stage so I mapped them into variation for feasibility of visualization. 
+PHIA,4044,41,10,4,23,0,4122,
+HealthBench,0,0,0,2,1,0,3,
+LifeAgentBench,14091,0,3398,0,0,0,17489,
+CGM Speak,3287,228,437,0,57,57,4066,
+PerQA,6123,0,0,0,0,0,6123,
+PHA,unknown,unknown,unknown,0,50,0,50,"They had 50 personas for multi turn evaluation of whole integrated system. Based on examples in the paper these 50 are counted as personal data grounded advice. 
+Distribution of tasks used to evaluate data science agent is not reported. "
+LLM-CGM,22,0,4,0,0,4,30,
+Total ,162567,135269,3850,6,90131,61,391884,

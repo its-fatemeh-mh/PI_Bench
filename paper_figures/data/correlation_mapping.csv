@@ -1,0 +1,5 @@
+Dimension,CGM Speak,DM-Bench,HealthBench,LifeAgentBench,LLM-CGM,PerQA,PHA,PHIA
+Two measures-concurrent,yes,yes,N/A,N/A,N/A,N/A,yes,yes
+Two measures-delayed,no,yes,N/A,N/A,N/A,N/A,no,no
+Measure-named time,no,yes,N/A,N/A,N/A,N/A,yes,yes
+Measure-event,no,no,N/A,N/A,N/A,N/A,no,yes

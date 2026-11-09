@@ -1,0 +1,581 @@
+set,template_no,tid,parts,reason
+NC,NC-001,Ta3e579e4,comparison,magnitude vs previous day (a)
+NC,NC-002,T9324120b,variation,extremum with day lookup
+NC,NC-003,Tcf94e982,comparison + comparison,"direction vs previous day, twice (c)"
+NC,NC-004,Te77fb6d0,variation,"extremum day, then lookup/average check"
+NC,NC-005,T95668e12,variation,extremum with day lookup
+NC,NC-006,T632947e5,variation,extremum with day lookup
+NC,NC-007,T3c058054,variation,"extremum day, then lookup/average check"
+NC,NC-008,T3d3b9972,variation,extremum of measures with day lookup
+NC,NC-009,T7ace199a,comparison,magnitude vs previous day (a)
+NC,NC-010,T3dbf0e9a,variation,"extremum day, then lookup/average check"
+NC,NC-011,Tdc899141,variation,"extremum day, then lookup/average check"
+NC,NC-012,T9e426906,variation,extremum with day lookup
+NC,NC-013,T887ed401,variation,extremum with day lookup
+NC,NC-014,T9ae75288,variation + variation,extremum lookup plus most-frequent category
+NC,NC-015,T7f44d2b3,variation + variation,extremum lookup plus most-frequent category
+NC,NC-016,T8a2e402d,variation + variation,extremum lookup plus most-frequent category
+NC,NC-017,T738d1289,comparison,magnitude vs previous day (a)
+NC,NC-018,T680135c4,variation,count of days above/below average
+NC,NC-019,T8b2c4537,variation,extremum with day lookup
+NC,NC-020,T634ab8eb,variation + variation,extremum lookup plus most-frequent category
+NC,NC-021,T62efcc9e,variation + variation,extremum lookup plus most-frequent category
+NC,NC-022,T99532fa9,comparison,pairwise: which is greater/longer (b)
+NC,NC-023,T8773f47e,variation,extremum of measures with day lookup
+NC,NC-024,T034a7265,comparison,pairwise: which activity is more/longer (b)
+NC,NC-025,T9cc6d2fc,comparison,pairwise: which activity is more/longer (b)
+NC,NC-026,Td8d659c0,variation,extremum with day lookup
+NC,NC-027,Tf7af5ab1,variation + variation,extremum lookup plus most-frequent category
+NC,NC-028,Tf61a64ab,variation,"extremum day, then lookup/average check"
+NC,NC-029,Tf2f99bf8,comparison,pairwise: which is greater/longer (b)
+NC,NC-030,Tf16055ad,comparison,magnitude vs previous day (a)
+NC,NC-031,Tebe28649,variation + variation,extremum lookup plus most-frequent category
+NC,NC-032,Te7d218ae,variation,largest gap between max and min
+NC,NC-033,Te12a67b8,comparison,pairwise: which is greater/longer (b)
+NC,NC-034,Td2127119,variation,most frequent category
+NC,NC-035,T4e439be2,variation + variation,extremum lookup plus most-frequent category
+NC,NC-036,Tcea91658,variation + variation,extremum lookup plus most-frequent category
+NC,NC-037,Tc71b93f1,comparison,pairwise: which is greater/longer (b)
+NC,NC-038,Tc610a7b3,variation + variation,extremum day plus most-frequent and lookups
+NC,NC-039,Tc25e2e91,variation,extremum of measures with day lookup
+NC,NC-040,Tc140ce1c,comparison + comparison,more calories vs previous day; did category/other measures change
+NC,NC-041,Tb95355cc,variation + variation,extremum day plus most-frequent and lookups
+NC,NC-042,Tb73057ad,comparison,cross-measure: how many minutes longer (b)
+NC,NC-043,T5b100ec1,variation,extremum of measures with day lookup
+NC,NC-044,T84475d97,comparison + comparison,"direction vs previous day, twice (c)"
+NC,NC-045,Tfd5286ba,comparison,pairwise: which is greater/longer (b)
+NC,NC-046,T0aa3d34f,comparison,cross-measure: how many minutes longer (b)
+NC,NC-047,T35b3dcb1,variation + variation + comparison,"lookup, most-eaten lookup, rmssd vs previous day"
+NC,NC-048,T34641d9e,variation + variation,extremum day plus most-frequent and lookups
+NC,NC-049,T19202ffe,variation,extremum with day lookup
+NC,NC-050,T21239c36,comparison,cross-measure how many more/higher (b)
+NC,NC-051,T28e9b587,variation + variation,extremum lookup plus most-frequent category
+NC,NC-052,T32da010d,variation,most frequent category
+NC,NC-053,T3d5530cd,variation,extremum with day lookup
+NC,NC-054,T291ab28a,comparison,cross-measure how many more/higher (b)
+NC,NC-055,T3fc11bf0,variation + variation,extremum day plus most-frequent and lookups
+NC,NC-056,T2c4c2476,variation,"extremum day, then most-frequent category"
+NC,NC-057,T17be92fd,comparison + comparison,increase vs yesterday plus implied vs-yesterday conditions
+NC,NC-058,Tbdc46ef2,variation,"highest proportion day, then lookup"
+NC,NC-059,T14ee67c1,variation,extremum day coincidence check
+NC,NC-060,Ta59c938f,comparison + comparison,"magnitude vs previous day, twice (a)"
+NC,NC-061,T808d3816,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-062,T8bf6f6bf,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-063,T4bab0281,comparison,pairwise: which is used more often (b)
+NC,NC-064,Tbe2e73e7,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-065,T4f4915e2,comparison,magnitude vs previous day (a)
+NC,NC-066,T7d54bea3,variation + variation,extremum lookup plus most-frequent category
+NC,NC-067,T15823953,comparison + comparison,"magnitude vs previous day, twice (a)"
+NC,NC-068,T1bfb2208,variation,extremum with day lookup
+NC,NC-069,T44101246,variation,extremum day coincidence check
+NC,NC-070,T2b52211a,comparison,magnitude vs previous day (a)
+NC,NC-071,T529696c9,variation,"highest proportion day, then lookup"
+NC,NC-072,T047aab1d,comparison,pairwise: which is used more often (b)
+NC,NC-073,T4b2bd1b7,comparison + comparison,increase vs yesterday plus implied vs-yesterday conditions
+NC,NC-074,Tc73797fa,variation + variation,extremum lookup plus most-frequent category
+NC,NC-075,Taf6dc911,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-076,T95ddf399,comparison,magnitude vs previous day (a)
+NC,NC-077,Tee2898fc,variation,"extremum day, then most-frequent category"
+NC,NC-078,Ta444ecd2,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-079,T2d9f9b9b,variation,extremum with day lookup
+NC,NC-080,Tfc4e3790,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-081,T3f203c67,variation,"extremum day, then most-frequent category"
+NC,NC-082,Tcbde6f40,comparison,cross-measure how many more/higher (b)
+NC,NC-083,Tca38f86e,variation,extremum of measures with day lookup
+NC,NC-084,T04a9ff80,comparison,cross-measure how many more/higher (b)
+NC,NC-085,T1a6289c9,variation,extremum of measures with day lookup
+NC,NC-086,Td27d953f,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-087,T21b5e643,comparison,cross-measure how many more/higher (b)
+NC,NC-088,T3ef97320,variation,extremum of measures with day lookup
+NC,NC-089,T57d7b058,variation,extremum of measures with day lookup
+NC,NC-090,T662d5e5d,comparison,cross-measure how many more/higher (b)
+NC,NC-091,T67af5cc9,comparison,cross-measure how many more/higher (b)
+NC,NC-092,Ta9437251,comparison,cross-measure how many more/higher (b)
+NC,NC-093,T3f24b9c2,comparison,cross-measure how many more/higher (b)
+NC,NC-094,Ta097201c,comparison,cross-measure how many more/higher (b)
+NC,NC-095,Tb16139cc,comparison,cross-measure how many more/higher (b)
+NC,NC-096,Tad843479,variation,"extremum day, then most-frequent category"
+NC,NC-097,T9a2cabc0,variation,extremum of measures with day lookup
+NC,NC-098,T9b3842d1,variation + variation,extremum lookup plus most-frequent category
+NC,NC-099,T69795284,comparison,cross-measure how many more/higher (b)
+NC,NC-100,Te8dfa931,variation,extremum of measures with day lookup
+NC,NC-101,T145dffe4,comparison,pairwise: which minimum is lower (b)
+NC,NC-102,Te3ca2fd8,variation,extremum condition (highest when lowest)
+NC,NC-103,Te372d138,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-104,T35e7df19,variation,"extremum day, then most-frequent category"
+NC,NC-105,Tb7eababd,variation,"extremum day, then most-frequent category"
+NC,NC-106,Ta4155470,variation,extremum of measures with day lookup
+NC,NC-107,T4a571ee4,variation + variation,extremum lookup plus most-frequent category
+NC,NC-108,T65f4ca84,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-109,Tb2493958,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-110,Ta61cb5a0,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-111,T37a6bda1,variation,"extremum day, then most-frequent category"
+NC,NC-112,Tc54f96a2,variation,"extremum day, then most-frequent category"
+NC,NC-113,T22fffb56,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-114,T12cec356,variation,"extremum day, then most-frequent category"
+NC,NC-115,T3b113592,variation,extremum of measures with day lookup
+NC,NC-116,Tae76f893,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-117,T08e139d8,comparison + variation,magnitude vs previous day plus most-common lookup
+NC,NC-118,T52d719b4,comparison,pairwise: which is used more often (b)
+NC,NC-119,T0d48d8f4,variation,extremum of measures with day lookup
+NC,NC-120,T3df85a65,variation,extremum of measures with day lookup
+NC,NC-121,Tebc87592,variation,"extremum day, then most-frequent category"
+NC,NC-122,T588e4680,comparison,pairwise: which is used more often (b)
+NC,NC-123,Td8b02c74,comparison,pairwise: which is used more often (b)
+NC,NC-124,T19ee3ada,comparison,pairwise: which is used more often (b)
+NC,NC-125,Tc761666d,comparison,pairwise: which is used more often (b)
+NC,NC-126,T9ba1abb8,comparison,pairwise: which is used more often (b)
+NC,NC-127,T4595bd92,comparison,pairwise: which is used more often (b)
+TA,TA-001,Tdc0bfbbd,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-002,T4729bc5d,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-003,T5c28b7fe,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-004,Tf709855d,variation,long trend: consecutive days/weeks
+TA,TA-005,Tafc6a9c5,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-006,T2ea3e5ba,variation,long trend: consecutive days/weeks
+TA,TA-007,Tf28d8662,variation,long trend: consecutive days/weeks
+TA,TA-008,T9d990e4f,variation,long trend: consecutive days/weeks
+TA,TA-009,T89f7f1da,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-010,T7afba275,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-011,T133f1aa0,variation,long trend: consecutive days/weeks
+TA,TA-012,Tb8285d90,variation,long trend: consecutive days/weeks
+TA,TA-013,T762f94ec,variation,half-week shift and averages (half-week rule)
+TA,TA-014,T7bccef8e,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-015,T6e487937,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-016,T7cb699d0,comparison + comparison,opposite directions vs previous day (c)
+TA,TA-017,Td3ca17ac,comparison + comparison,opposite directions vs previous day (c)
+TA,TA-018,T580263ad,variation,long trend: consecutive days/weeks
+TA,TA-019,T57563e21,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-020,Td8a76672,variation,long trend: consecutive days/weeks
+TA,TA-021,Tcb5193e4,variation,long trend: consecutive days/weeks
+TA,TA-022,Tffc7639f,comparison + comparison,opposite directions vs previous day (c)
+TA,TA-023,T7ccbb4a1,variation,long trend: consecutive days/weeks
+TA,TA-024,T7f71de02,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-025,T89da17ca,comparison + comparison,conditional on increase vs previous day
+TA,TA-026,T8b6241ca,variation,long trend: consecutive days/weeks
+TA,TA-027,T8fdbdc7d,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-028,Tc693451c,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-029,Ta4fdfa00,variation,long trend: consecutive days/weeks
+TA,TA-030,Ta67f5925,variation,long trend: consecutive days/weeks
+TA,TA-031,Taa225095,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-032,Tb3111742,variation,long trend: consecutive days/weeks
+TA,TA-033,Tc4b935af,comparison,same category as previous day (e)
+TA,TA-034,Tb5433c76,variation,long trend: consecutive days/weeks
+TA,TA-035,Tc3520a6e,variation,long trend: consecutive days/weeks
+TA,TA-036,Td8d74a3b,variation,long trend: consecutive days/weeks
+TA,TA-037,Td3801a36,comparison + comparison,more meals/steps than yesterday; improve/decrease
+TA,TA-038,T4c7ccc02,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-039,Tdd6c6e35,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-040,Tfa7fec32,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-041,T069d1ecd,variation,long trend: consecutive days/weeks
+TA,TA-042,T06f2968a,variation,long trend: consecutive days/weeks
+TA,TA-043,T08ae0953,comparison + comparison,more meals/steps than yesterday; improve/decrease
+TA,TA-044,T0aa5b1f9,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-045,T152824c1,variation,long trend: consecutive days/weeks
+TA,TA-046,T16a0f88c,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-047,T18dc5083,variation,long trend: consecutive days/weeks
+TA,TA-048,T2d818125,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-049,T2e776fea,comparison + comparison,increase when steps rose vs previous day (c)
+TA,TA-050,T31ee9755,variation,long trend: consecutive days/weeks
+TA,TA-051,Tec291fef,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-052,Tbf49394b,variation,long trend: consecutive days/weeks
+TA,TA-053,T375b4a6c,variation,long trend: consecutive days/weeks
+TA,TA-054,T45e87ecb,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-055,T3f90f7d9,variation,long trend: consecutive days/weeks
+TA,TA-056,T3dbed68e,variation,long trend: consecutive days/weeks
+TA,TA-057,T38b9a065,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-058,T22ad3711,variation,long trend: consecutive days/weeks
+TA,TA-059,Te9dc60c3,variation,"condition over several days, at least half"
+TA,TA-060,T99cd4073,variation,long trend: consecutive days/weeks
+TA,TA-061,T95a0e893,variation,long trend: consecutive days/weeks
+TA,TA-062,Tc4ebcaa4,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-063,T378b194b,variation,long trend: consecutive days/weeks
+TA,TA-064,T0b99e621,variation,long trend: consecutive days/weeks
+TA,TA-065,Tf7bf682e,variation,long trend: consecutive days/weeks
+TA,TA-066,T9be4949f,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-067,Te9d51377,variation,long trend: consecutive days/weeks
+TA,TA-068,Tceeed945,variation,long trend: consecutive days/weeks
+TA,TA-069,T01498e3a,variation,long trend: consecutive days/weeks
+TA,TA-070,T9edfb634,variation,long trend: consecutive days/weeks
+TA,TA-071,T86cc03a9,variation,long trend: consecutive days/weeks
+TA,TA-072,T93221d54,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-073,T62edcdae,variation,long trend: consecutive days/weeks
+TA,TA-074,T5a559de9,variation,long trend: consecutive days/weeks
+TA,TA-075,T9352b19e,variation,long trend: consecutive days/weeks
+TA,TA-076,T8e45613e,variation,long trend: consecutive days/weeks
+TA,TA-077,T91b59dea,variation,long trend: consecutive days/weeks
+TA,TA-078,Ta88252ab,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-079,T937346ce,variation,long trend: consecutive days/weeks
+TA,TA-080,T5e7bd706,variation,long trend: consecutive days/weeks
+TA,TA-081,Tc72c2aba,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-082,Tc12e0b23,variation,long trend: consecutive days/weeks
+TA,TA-083,T4b8eb4e6,variation,long trend: consecutive days/weeks
+TA,TA-084,Tc8dd5bad,comparison + comparison,"direction vs previous day, twice (c)"
+TA,TA-085,T062b25f7,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-086,Tc4ae0922,variation,long trend: consecutive days/weeks
+TA,TA-087,T0364f84c,comparison,"direction/same vs previous day or week (c, d)"
+TA,TA-088,Tf93a2c6e,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-089,Tcb398afa,variation,long trend: consecutive days/weeks
+TA,TA-090,Tc5ac3f4c,comparison + comparison,"steps vs previous day, sleep measure that night (c)"
+TA,TA-091,Tf6f36d94,variation,long trend: consecutive days/weeks
+TA,TA-092,T00ff90d1,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-093,T59f23dfb,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-094,T10e64880,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-095,Ta3cc398b,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-096,T12e29dd6,variation,long trend: consecutive days/weeks
+TA,TA-097,T85e8a74a,comparison + comparison,"increase on date (implied previous day), twice (c)"
+TA,TA-098,T3256d0e8,comparison + comparison,"steps vs previous day, sleep measure that night (c)"
+TA,TA-099,T35a845d1,variation,long trend: consecutive days/weeks
+TA,TA-100,T4d025d98,variation,long trend: consecutive days/weeks
+TA,TA-101,Tf5d00442,variation,long trend: consecutive days/weeks
+TA,TA-102,T1b3bfcaa,comparison + comparison,opposite directions vs previous day (c)
+TA,TA-103,T4ccabbac,comparison,"several measures, one direction vs previous day (c)"
+TA,TA-104,T8836bc9e,variation,long trend: consecutive days/weeks
+TA,TA-105,T70bd67ec,variation,long trend: consecutive days/weeks
+TA,TA-106,T5e332bbd,variation,long trend: consecutive days/weeks
+TA,TA-107,T89f6a448,variation,long trend: consecutive days/weeks
+TA,TA-108,T06676e73,variation,long trend: consecutive days/weeks
+TA,TA-109,T9991bc8c,variation,long trend: consecutive days/weeks
+TA,TA-110,T148144a5,variation,long trend: consecutive days/weeks
+TA,TA-111,T168afa70,variation,long trend: consecutive days/weeks
+TA,TA-112,T85a2015b,variation,long trend: consecutive days/weeks
+TA,TA-113,Tba3e9c59,variation,long trend: consecutive days/weeks
+TA,TA-114,Tbe4a5f0c,variation,long trend: consecutive days/weeks
+TA,TA-115,Te11215f8,variation,long trend: consecutive days/weeks
+TA,TA-116,T0a8a38a2,variation,long trend: consecutive days/weeks
+TA,TA-117,T4fc709be,variation,long trend: consecutive days/weeks
+TA,TA-118,T15da042d,variation,long trend: consecutive days/weeks
+TA,TA-119,T90b9e727,variation,"condition over several days, at least half"
+TA,TA-120,T7c17feb7,variation,"condition over several days, at least half"
+TA,TA-121,Tb3bca7bd,variation,long trend: consecutive days/weeks
+FQ,FQ-001,Te2e39908,variation,single ask
+FQ,FQ-002,T882c64e8,variation,single ask
+FQ,FQ-003,Ta3ad37d7,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-004,Te3c7f2eb,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-005,Te199f933,variation,single ask
+FQ,FQ-006,Te878490a,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-007,T2ccc23db,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-008,T84e3f1a7,variation,single ask
+FQ,FQ-009,T8cbcde6d,variation,single ask
+FQ,FQ-010,T6a63356d,variation,single ask
+FQ,FQ-011,T5a5f4f3f,variation,single ask
+FQ,FQ-012,Ted020ba2,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-013,T8ed57c8a,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-014,T2e8ddd21,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-015,T05bcff5b,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-016,Tef6c49e3,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-017,T93539f4f,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-018,T1ed20cf0,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-019,T4a7ad7a2,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-020,T61564f62,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-021,T49ad6847,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-022,Tc148486d,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-023,Tcc788482,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-024,T9aa47ec6,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-025,T0056ee1a,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-026,Tf683ba10,variation + variation + variation + variation,"4 separate asks (each wh-question / ask), all variation"
+FQ,FQ-027,T38793296,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-028,T504bb39e,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-029,T67a4afc0,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-030,T0aa47995,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-031,T2097e6ec,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-032,T7a9d40bb,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-033,Tcc2d3441,variation,single ask
+FQ,FQ-034,Tc10c6d89,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-035,Tcf3f4a3e,variation + variation + variation + variation,"4 separate asks (each wh-question / ask), all variation"
+FQ,FQ-036,T0e12f608,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-037,T7c3b8848,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-038,T02e2ce04,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-039,Ted60acf1,variation,single ask
+FQ,FQ-040,Td04a15dc,variation,single ask
+FQ,FQ-041,T7b6a2a6e,variation,single ask
+FQ,FQ-042,Tb6c02454,variation,single ask
+FQ,FQ-043,T7f28ec25,variation,single ask
+FQ,FQ-044,T73779f5f,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-045,T21e9f243,variation,single ask
+FQ,FQ-046,T0f53782d,variation,single ask
+FQ,FQ-047,T505da86c,variation,single ask
+FQ,FQ-048,T3abe0a16,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-049,T773b6148,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-050,T499fe1e6,variation,single ask
+FQ,FQ-051,Td4934862,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-052,T625574b7,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-053,T02702af5,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-054,Tb454feb6,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-055,Taa2fb630,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-056,Tb7540469,variation,single ask
+FQ,FQ-057,T25d55a7d,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-058,T37e4828d,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-059,T18326740,variation,single ask
+FQ,FQ-060,T190644c5,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-061,Te3030751,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-062,Ta8bc879a,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-063,T93867aae,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-064,Tea1110d2,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-065,T0885ba0a,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-066,T7b858185,variation,single ask
+FQ,FQ-067,T5d4e6b36,variation,single ask
+FQ,FQ-068,T97c7e9cb,variation,single ask
+FQ,FQ-069,T107548fa,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-070,T4fea61ae,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-071,T124f7383,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-072,T38bf816d,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-073,Tfafae427,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-074,T5c3f7a10,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-075,Tceb4d1eb,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-076,T727eb7b0,variation,single ask
+FQ,FQ-077,T8ee2a9e3,variation,single ask
+FQ,FQ-078,T1f2fec98,variation,single ask
+FQ,FQ-079,T755c4068,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-080,T825d3701,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-081,T7aeb5111,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-082,T18299d0f,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+FQ,FQ-083,T01b5d00c,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-084,T61a0eeee,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+FQ,FQ-085,Taf07d57d,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+AS,AS-001,T7ef4a460,variation,single ask
+AS,AS-002,Tb9327cb2,variation,single ask
+AS,AS-003,T42d81922,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-004,T7b858185,variation,single ask
+AS,AS-005,T1e9d4042,variation,single ask
+AS,AS-006,Tfc329a80,variation,single ask
+AS,AS-007,Td144b009,variation,single ask
+AS,AS-008,Tedd21d5f,variation,single ask
+AS,AS-009,T6a02b8e1,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-010,T7a81c049,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-011,Taf129cfd,variation,single ask
+AS,AS-012,T1954940d,variation,single ask
+AS,AS-013,Tef3a31b2,variation,single ask
+AS,AS-014,Tade470bf,variation,single ask
+AS,AS-015,Tabcd0e9d,variation,single ask
+AS,AS-016,T0eb5a11b,variation,single ask
+AS,AS-017,Tf1bf8a69,variation,single ask
+AS,AS-018,T563e06f8,variation,single ask
+AS,AS-019,Ta2e372f1,variation,single ask
+AS,AS-020,Ta24ababa,variation,single ask
+AS,AS-021,T3ed99193,variation,single ask
+AS,AS-022,T106c2c58,variation,single ask
+AS,AS-023,T4dcdf64a,variation,single ask
+AS,AS-024,T293ee301,variation,single ask
+AS,AS-025,Tf2731689,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-026,T3e580acf,variation,single ask
+AS,AS-027,T8a842e81,variation,single ask
+AS,AS-028,Tad7a75c5,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-029,Tfb6f964b,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-030,T3153ef10,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-031,T6761b874,variation,single ask
+AS,AS-032,T64c5fff2,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-033,T217a5c86,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-034,Ta208fc29,variation,single ask
+AS,AS-035,T89d78f42,variation,single ask
+AS,AS-036,T891bef0e,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+AS,AS-037,Tefc3024d,variation + variation + variation,"3 separate asks (each wh-question / ask), all variation"
+AS,AS-038,T6b5e39d6,variation,single ask
+AS,AS-039,T4736c9dd,variation,single ask
+AS,AS-040,T4c3f42e9,variation,single ask
+AS,AS-041,T2b8d8973,variation,single ask
+AS,AS-042,T07e1c8ef,variation,single ask
+AS,AS-043,Tc6f28153,variation,single ask
+AS,AS-044,T15274971,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-045,Tc1d12ece,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-046,Ta5f5da15,variation,single ask
+AS,AS-047,T2feabda1,variation,single ask
+AS,AS-048,Ta2083a5e,variation,single ask
+AS,AS-049,Te490556f,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-050,T58aa4829,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-051,T4015e02e,variation,single ask
+AS,AS-052,Ta6e4282f,variation,single ask
+AS,AS-053,T09c1ea4f,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-054,T03029d2c,variation,single ask
+AS,AS-055,Te6144647,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-056,Te06d5865,variation,single ask
+AS,AS-057,T614b5cc5,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-058,T5dab2100,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-059,Tb02d8fb8,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-060,T216144b5,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-061,T07153f30,variation,single ask
+AS,AS-062,Ta17dc08c,variation,single ask
+AS,AS-063,T4841efef,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-064,Td64c27f4,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-065,Te0d9db90,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-066,T099f627a,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-067,T97d7e85c,variation,single ask
+AS,AS-068,Tfac2729b,variation,single ask
+AS,AS-069,T88420c1d,variation,single ask
+AS,AS-070,T9250cd24,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-071,T861ec91a,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-072,Tf01ca1a6,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-073,T75b547e5,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-074,Tdd14f1bf,variation,single ask
+AS,AS-075,T36592684,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-076,Tc4a96b15,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-077,Taf44a6e6,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-078,T187a5cc9,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-079,Tcc31606c,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-080,T41b98d7f,variation,single ask
+AS,AS-081,T1671cf4e,variation,single ask
+AS,AS-082,T79d4a59d,variation,single ask
+AS,AS-083,T620bc1b7,variation,single ask
+AS,AS-084,Te0f65f1c,variation,single ask
+AS,AS-085,T8bc024c7,variation,single ask
+AS,AS-086,Tedb5665c,variation,single ask
+AS,AS-087,Tc8a7ac6c,variation,single ask
+AS,AS-088,Ta672b355,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-089,Te15dbbd4,variation,single ask
+AS,AS-090,Te9ba2a10,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-091,T7c77f5c6,variation,single ask
+AS,AS-092,T68d16401,variation,single ask
+AS,AS-093,T4a9a3c85,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-094,T257ade1e,variation,single ask
+AS,AS-095,Tb6c26c86,variation,single ask
+AS,AS-096,T09dcbf56,variation,single ask
+AS,AS-097,Tfd753218,variation,single ask
+AS,AS-098,Tdcde7ebd,variation,single ask
+AS,AS-099,T2fa77d85,variation,single ask
+AS,AS-100,T475ee8b8,variation,single ask
+AS,AS-101,T1a9f177b,variation,single ask
+AS,AS-102,T10597b1a,variation,single ask
+AS,AS-103,T2a8235eb,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-104,Tbb780322,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-105,Td673ecd4,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-106,Tb1848fbf,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-107,Tbe5e09e4,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-108,T1c1a2982,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-109,T5896aead,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-110,T709c3627,variation,single ask
+AS,AS-111,Tc893f289,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-112,T68db96ea,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-113,T23d50310,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-114,T4617ea6a,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-115,T14296f04,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+AS,AS-116,T61822b29,variation,single ask
+AS,AS-117,T5a2e7acf,variation,single ask
+AS,AS-118,Ta8419e0f,variation + variation,"2 separate asks (each wh-question / ask), all variation"
+CQ,CQ-001,T4877af7e,variation,single ask
+CQ,CQ-002,T1169fad7,variation,single ask
+CQ,CQ-003,Tceedce8f,variation,single ask
+CQ,CQ-004,Tcc2535cc,variation,single ask
+CQ,CQ-005,T925e4975,variation,single ask
+CQ,CQ-006,Tf79de44c,variation,single ask
+CQ,CQ-007,T2784e388,variation,single ask
+CQ,CQ-008,T18f1ca3c,variation,single ask
+CQ,CQ-009,T58e433ee,variation,single ask
+CQ,CQ-010,T566fecdc,variation,single ask
+CQ,CQ-011,Td6b5454e,variation,single ask
+CQ,CQ-012,Tbd9978f0,variation,single ask
+CQ,CQ-013,T5bfe5afe,variation,single ask
+CQ,CQ-014,T207a2da1,variation,single ask
+CQ,CQ-015,Te3a9d38c,variation,single ask
+CQ,CQ-016,T01f83198,variation,single ask
+CQ,CQ-017,T174bcde9,variation,single ask
+CQ,CQ-018,Tdd43391a,variation,single ask
+CQ,CQ-019,T31e2a462,variation,single ask
+CQ,CQ-020,Tf9bc8556,variation,single ask
+CQ,CQ-021,T9ea83dd9,variation,single ask
+CQ,CQ-022,T988f6584,variation,single ask
+CQ,CQ-023,Ta405f7f7,variation,single ask
+CQ,CQ-024,T0d65e044,variation,single ask
+CQ,CQ-025,Tfa0fba46,variation,single ask
+CQ,CQ-026,Tadba446b,variation,single ask
+CQ,CQ-027,Td6f52ae6,variation,single ask
+CQ,CQ-028,T36340a16,variation,single ask
+CQ,CQ-029,T3406d42a,variation,single ask
+CQ,CQ-030,Te9e8669d,variation,single ask
+CQ,CQ-031,T4160cad2,variation,single ask
+CQ,CQ-032,T3655766b,variation,single ask
+CQ,CQ-033,T0456ae2a,variation,single ask
+CQ,CQ-034,T20515ea8,variation,single ask
+CQ,CQ-035,T08e787f2,variation,single ask
+CQ,CQ-036,Tf43daf66,variation,single ask
+CQ,CQ-037,T6ace1c27,variation,single ask
+CQ,CQ-038,T33a5ab5c,variation,single ask
+CQ,CQ-039,T83747065,variation,single ask
+CQ,CQ-040,T54021cac,variation,single ask
+CQ,CQ-041,Tc9e30f81,variation,single ask
+CQ,CQ-042,Tbd07106b,variation,single ask
+CQ,CQ-043,T80f34251,variation,single ask
+CQ,CQ-044,Tf8e1f31a,variation,single ask
+CQ,CQ-045,Td1b821de,variation,single ask
+CQ,CQ-046,T0e88cff0,variation,single ask
+CQ,CQ-047,T1c25cced,variation,single ask
+CQ,CQ-048,T07c91ebd,variation,single ask
+CQ,CQ-049,T39a57488,variation,single ask
+CQ,CQ-050,T4f3533d7,variation,single ask
+CQ,CQ-051,Tede9801c,variation,single ask
+CQ,CQ-052,T11420f72,variation,single ask
+CQ,CQ-053,Tab519470,variation,single ask
+CQ,CQ-054,T578e3918,variation,single ask
+CQ,CQ-055,Ta35f3faf,variation,single ask
+CQ,CQ-056,T5b4728b0,variation,single ask
+CQ,CQ-057,Tead7bc81,variation,single ask
+CQ,CQ-058,T8832a44c,variation,single ask
+CQ,CQ-059,Tc33decac,variation,single ask
+CQ,CQ-060,T8e3db48d,variation,single ask
+CQ,CQ-061,T92b8e64c,variation,single ask
+CQ,CQ-062,Tbc16b271,variation,single ask
+CQ,CQ-063,T347c696b,variation,single ask
+CQ,CQ-064,T634026a8,variation,single ask
+CQ,CQ-065,T467c90a4,variation,single ask
+CQ,CQ-066,Tec836607,variation,single ask
+CQ,CQ-067,T08b9ada0,variation,single ask
+CQ,CQ-068,T79120d5f,variation,single ask
+CQ,CQ-069,T415a7e0d,variation,single ask
+CQ,CQ-070,T26b7c1c7,variation,single ask
+CQ,CQ-071,T774ed648,variation,single ask
+CQ,CQ-072,T866c3842,variation,single ask
+CQ,CQ-073,T46a7e9f2,variation,single ask
+CQ,CQ-074,Taf64f9f7,variation,single ask
+CQ,CQ-075,T6cec9dfd,variation,single ask
+CQ,CQ-076,T51acba31,variation,single ask
+CQ,CQ-077,T977313fc,variation,single ask
+CQ,CQ-078,Teed117c9,variation,single ask
+CQ,CQ-079,T3b424dd8,variation,single ask
+CQ,CQ-080,T95dc6b65,variation,single ask
+CQ,CQ-081,Tc46c0562,variation,single ask
+CQ,CQ-082,T08f701f6,variation,single ask
+CQ,CQ-083,T3bb4d107,variation,single ask
+CQ,CQ-084,Tc4536e50,variation,single ask
+CQ,CQ-085,Tfa9db523,variation,single ask
+CQ,CQ-086,T9ed18d87,variation,single ask
+CQ,CQ-087,Tcc6b1368,variation,single ask
+CQ,CQ-088,T5208d74a,variation,single ask
+CQ,CQ-089,Ta9ac3e31,variation,single ask
+CQ,CQ-090,Tf7dd2f06,variation,single ask
+CQ,CQ-091,T090502bd,variation,single ask
+CQ,CQ-092,Ta70cc8b7,variation,single ask
+CQ,CQ-093,T25fdd50a,variation,single ask
+CQ,CQ-094,T240963af,variation,single ask
+CQ,CQ-095,T1d6a99d6,variation,single ask
+CQ,CQ-096,T0871842e,variation,single ask
+CQ,CQ-097,T18ac0496,variation,single ask
+CQ,CQ-098,T3705ec6c,variation,single ask
+CQ,CQ-099,T083ffa76,variation,single ask
+CQ,CQ-100,T382438e9,variation,single ask
+CQ,CQ-101,T48260951,variation,single ask
+CQ,CQ-102,T793e7d71,variation,single ask
+CQ,CQ-103,Tf9179dcf,variation,single ask
+CQ,CQ-104,T5f63514a,variation,single ask
+CQ,CQ-105,Td891cdb8,variation,single ask
+CQ,CQ-106,T898ac179,variation,single ask
+CQ,CQ-107,Tf03c47f2,variation,single ask
+CQ,CQ-108,T7230e9d8,variation,single ask
+CQ,CQ-109,T8b2219c9,variation,single ask
+CQ,CQ-110,T32e6e266,variation,single ask
+CQ,CQ-111,Tf9b3d700,variation,single ask
+CQ,CQ-112,T2a7baabf,variation,single ask
+CQ,CQ-113,Tb2619ec7,variation,single ask
+CQ,CQ-114,Tb5b29fe1,variation,single ask
+CQ,CQ-115,T3fa41a00,variation,single ask
+CQ,CQ-116,T51e50403,variation,single ask
+CQ,CQ-117,T4f64f738,variation,single ask
+CQ,CQ-118,T9617502b,variation,single ask
+CQ,CQ-119,T7a188580,variation,single ask
+CQ,CQ-120,T53a16d02,variation,single ask
+CQ,CQ-121,T1be053d0,variation,single ask
+CQ,CQ-122,Tb6848fd2,variation,single ask
+CQ,CQ-123,T36d995ce,variation,single ask
+CQ,CQ-124,Td43531d4,variation,single ask
+CQ,CQ-125,T2699d61d,variation,single ask
+CQ,CQ-126,Tdd885934,variation,single ask
+CQ,CQ-127,Teb474c47,variation,single ask
+CQ,CQ-128,T463fc256,variation,single ask
+CQ,CQ-129,Ta42b61ef,variation,single ask

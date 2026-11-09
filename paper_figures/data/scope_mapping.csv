@@ -1,0 +1,6 @@
+Dimension,CGM Speak,DM-Bench,HealthBench,LifeAgentBench,LLM-CGM,PerQA,PHA,PHIA
+Global,no,no,N/A,no,yes,YES,yes,Yes
+Time window,yes,yes,N/A,yes,yes,yes,yes,yes
+Threshold,YES,yes,N/A,YES,NO,yes,yes,yes
+Ordinal,NO,no,N/A,NO,YES,yes,no,yes
+Event-relative,NO,no,N/A,NO,NO,yes,yes,no
