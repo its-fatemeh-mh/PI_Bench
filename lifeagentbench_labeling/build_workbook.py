@@ -3,7 +3,7 @@
 1. Group questions into templates: replace the parts that change (user, date, measure,
    food, activity, numbers ...) with slots. Same normalized text -> same template id (tid).
 2. Join the hand labels from labels.csv by tid (parts, reason).
-3. Derive var_parts / comp_parts / label from parts and copy them to every question.
+3. Count var_parts / comp_parts from parts and copy them to every question.
 4. Write one workbook: README, Labeling_prompt, <SET>_templates and <SET>_rows sheets.
 
 Run from this folder:  python build_workbook.py
@@ -70,30 +70,26 @@ def build_set(name, labels):
     assert not missing and not unused, (name, "unlabeled:", missing, "unknown tids:", unused)
     tab = tab.merge(lab[["tid", "template_no", "parts", "reason"]], on="tid")
 
-    # ---- 3. derive counts and label from parts
+    # ---- 3. count parts
     tab["var_parts"] = tab.parts.str.count("variation")
     tab["comp_parts"] = tab.parts.str.count("comparison")
-    tab["label"] = [("mixed" if v and c else "comparison" if c else "variation")
-                    for v, c in zip(tab.var_parts, tab.comp_parts)]
-    tab = tab.sort_values("template_no")[["template_no", "tid", "count", "template", "label",
+    tab = tab.sort_values("template_no")[["template_no", "tid", "count", "template",
                                           "example_questions", "parts", "var_parts", "comp_parts", "reason"]]
 
-    rows = df.merge(tab[["tid", "template_no", "label", "var_parts", "comp_parts"]], on="tid")
+    rows = df.merge(tab[["tid", "template_no", "var_parts", "comp_parts"]], on="tid")
     rows = rows.sort_values(["template_no", "sheet_row"])[
-        ["sheet_row", "template_no", "tid", "label", "question", "var_parts", "comp_parts",
+        ["sheet_row", "template_no", "tid", "question", "var_parts", "comp_parts",
          "template", "output_requirement", "Answer"]]
     assert len(rows) == len(df) == tab["count"].sum()
     return tab, rows
 
 
 # ---------------------------------------------------------------- 4. workbook
-PROMPT = """Label each question template as comparison, variation or mixed.
+PROMPT = """Count the comparison parts and variation parts of each question template.
 Read the template together with its example_questions (the template alone can hide food, activity or column words).
 Split the question into parts (each separate ask: ", and did...", ", and what...", "while", "along with"). Several measures inside one ask ("did X and Y both increase") are ONE part.
-Label each part, then the whole template:
-- all parts comparison -> comparison
-- all parts variation -> variation
-- at least one comparison part and one variation part -> mixed
+Label each part as comparison or variation. The template is not given one overall label;
+it keeps var_parts (number of variation parts) and comp_parts (number of comparison parts).
 
 COMPARISON part = compares specific data points against ONE reference point (not a long trend):
  a) Magnitude: "how much higher / how many more / how many minutes longer ... compared to the previous day", and "how many more X on the most active day compared to the least active day".
@@ -115,18 +111,19 @@ Every template also gets parts (e.g. "comparison + variation") and a short reaso
 
 README = [
     ("What this is", "Every LifeAgentBench question (sets NC, TA, FQ, AS, CQ) is grouped into a template and "
-                     "labeled comparison, variation or mixed. Built by build_workbook.py from data/*.csv and labels.csv."),
+                     "its comparison and variation parts are counted. Built by build_workbook.py from data/*.csv and labels.csv."),
     ("1. Templates", "Details that change between questions (user, date, measure, food, activity, numbers) are replaced "
                      "with slots. Questions with the same normalized text share a template. tid = 'T' + first 8 "
                      "characters of the MD5 of that text, so the same text always gets the same tid."),
     ("2. Labels", "Each template was read with its example questions and split into parts (separate asks). Each part is "
                   "comparison or variation (rules on sheet Labeling_prompt). The labels are stored in labels.csv."),
-    ("3. Template label", "All parts comparison -> comparison. All parts variation -> variation. Both -> mixed."),
+    ("3. Template counts", "Each template gets comp_parts and var_parts (number of comparison / variation parts). "
+                           "Templates are not given one overall label."),
     ("4. Part counts", "var_parts / comp_parts = number of variation / comparison parts in one question. "
                        "Variation parts of a set = sum of var_parts over its questions (same for comparison)."),
-    ("<SET>_templates", "One row per template: template_no, tid, count (questions), template (normalized text), label, "
+    ("<SET>_templates", "One row per template: template_no, tid, count (questions), template (normalized text), "
                         "example_questions (up to 3, split by ||), parts, var_parts, comp_parts, reason."),
-    ("<SET>_rows", "One row per question: sheet_row (row in data/<set>.csv, header = 1), template_no, tid, label, "
+    ("<SET>_rows", "One row per question: sheet_row (row in data/<set>.csv, header = 1), template_no, tid, "
                    "question, var_parts, comp_parts, template, output_requirement, Answer."),
 ]
 
@@ -173,10 +170,8 @@ def main():
     for s in SETS:
         tab, rows = build_set(s, labels)
         sheets[f"{s}_templates"], sheets[f"{s}_rows"] = tab, rows
-        q = rows.label.value_counts()
         stats.append({"Set": s, "Questions": len(rows), "Templates": len(tab),
-                      "comparison": q.get("comparison", 0), "variation": q.get("variation", 0),
-                      "mixed": q.get("mixed", 0), "Variation parts": rows.var_parts.sum(),
+                      "Variation parts": rows.var_parts.sum(),
                       "Comparison parts": rows.comp_parts.sum(),
                       "Total parts": rows.var_parts.sum() + rows.comp_parts.sum()})
     stats = pd.DataFrame(stats)

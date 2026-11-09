@@ -38,7 +38,7 @@ All outputs are overwritten and are deterministic.
 
 ## LifeAgentBench labeling
 
-**Goal:** label every LifeAgentBench question as *comparison*, *variation* or *mixed*, and count comparison and variation parts. These counts feed the LifeAgentBench row of `paper_figures/data/task_count.csv`.
+**Goal:** count the comparison parts and variation parts of every LifeAgentBench question. These counts feed the LifeAgentBench row of `paper_figures/data/task_count.csv`.
 
 **Logic** (`build_workbook.py`):
 
@@ -46,21 +46,21 @@ All outputs are overwritten and are deterministic.
 2. **Labels.** Each template was read with its example questions and split into *parts* (separate asks). Each part was labeled by hand and stored in `labels.csv` (`set, template_no, tid, parts, reason`):
    - **comparison**: compares data to *one* reference point (vs. the previous day or week, "A or B", "how many more X than Y").
    - **variation**: everything else (lookups, totals, averages, highest/lowest, most common category, counts over days, long trends).
-3. **Template label.** All parts comparison → `comparison`; all variation → `variation`; both → `mixed`.
-4. **Per question.** Each question inherits its template's label, `var_parts` and `comp_parts`.
+3. **Template counts.** Each template gets `comp_parts` (number of comparison parts) and `var_parts` (number of variation parts). Templates are not given a single overall label.
+4. **Per question.** Each question inherits its template's `comp_parts` and `var_parts`. The totals below are these counts summed over all questions.
 
 The full labeling rules are in the workbook sheet `Labeling_prompt`. The script stops with an error if a template has no label or `labels.csv` has a tid that no question uses.
 
 **Results** (`results/lifeagentbench_templates_labeled.xlsx`; sheets `README`, `Labeling_prompt`, `<SET>_templates`, `<SET>_rows`):
 
-| Set | Questions | Templates | comparison | variation | mixed | Variation parts | Comparison parts |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| NC | 2,735 | 127 | 954 | 1,661 | 120 | 2,261 | 1,314 |
-| TA | 2,811 | 121 | 1,380 | 1,431 | 0 | 1,431 | 2,084 |
-| FQ | 2,121 | 85 | 0 | 2,121 | 0 | 3,789 | 0 |
-| AS | 2,725 | 118 | 0 | 2,725 | 0 | 3,545 | 0 |
-| CQ | 3,065 | 129 | 0 | 3,065 | 0 | 3,065 | 0 |
-| **Total** | **13,457** | **580** | 2,334 | 11,003 | 120 | **14,091** | **3,398** |
+| Set | Questions | Templates | Variation parts | Comparison parts |
+|---|---:|---:|---:|---:|
+| NC | 2,735 | 127 | 2,261 | 1,314 |
+| TA | 2,811 | 121 | 1,431 | 2,084 |
+| FQ | 2,121 | 85 | 3,789 | 0 |
+| AS | 2,725 | 118 | 3,545 | 0 |
+| CQ | 3,065 | 129 | 3,065 | 0 |
+| **Total** | **13,457** | **580** | **14,091** | **3,398** |
 
 ## Paper figures
 
