@@ -1,4 +1,4 @@
-# Prompt C: classifying HealthBench examples (paper Appendix C)
+# Prompt: classifying HealthBench examples
 
 Used to find the HealthBench task examples that involve personal health informatics.
 Claude Haiku labeled all 5,000 conversations first. Claude Sonnet 4.6 re-labeled the ones Haiku marked as related, and every remaining candidate was then checked by hand.

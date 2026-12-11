@@ -1,8 +1,8 @@
-# Prompt D: mapping task examples to task categories (paper Appendix D)
+# Prompt: mapping task examples to task categories
 
-Used with Claude Sonnet 4.6 to put each task example into one of the six task categories (paper Fig. 1).
+Used with Claude Sonnet 4.6 to put each task example into one of the six task categories.
 The prompt was refined until it reached 90% accuracy on a hand-labeled 25% of task examples. All labels were then checked by hand.
-These category labels are what `paper_figures/data/task_count.csv` counts (paper Fig. 3).
+These category labels are what `paper_figures/data/task_count.csv` counts.
 
 Column names in `task_count.csv` use earlier names for some categories:
 

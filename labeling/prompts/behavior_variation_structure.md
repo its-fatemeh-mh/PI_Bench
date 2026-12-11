@@ -1,8 +1,8 @@
-# Prompt E: labeling the structure of Behavior Variations tasks (paper Appendix E)
+# Prompt: labeling the structure of Behavior Variations tasks
 
 Used with Claude Sonnet 4.6 on benchmarks with more than 5,000 task examples, to label the operation, measure and scope of each Behavior Variations task.
 The prompt was refined until it reached 85% accuracy on a hand-labeled 10% of task examples. All labels were then checked by hand.
-The scope types found here decide which cells are `yes` in `paper_figures/data/scope_mapping.csv` (paper Fig. 4).
+The scope types found here decide which cells are `yes` in `paper_figures/data/scope_mapping.csv`.
 
 ---
 
