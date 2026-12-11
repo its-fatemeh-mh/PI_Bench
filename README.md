@@ -22,7 +22,7 @@ paper_figures/
   - `behavior_variation_structure.md` labels the operation and scope of Behavior Variations tasks.
   - `healthbench_inclusion.md` selects the HealthBench examples that involve personal health data.
 
-  An LLM applied these prompts, and every label was checked by hand.
+ 
 - **`labeling/other benchmarks/labeled datasets/`** has the labeled tasks of CGM Speak, DM-Bench, HealthBench, LLM-CGM, PerQA, PHA and PHIA. Each task (or template) has its task category and structure. Most workbooks have a `README` sheet that explains their columns.
 - **`paper_figures/data/task_count.csv`** gives the number of task examples per task category for each benchmark. It shows how tasks are distributed across categories, and it was counted from the labeled files.
 - **`paper_figures/data/*_mapping.csv`** record whether each subtype appears in each benchmark. They were built from the structure labels in the labeled files:
