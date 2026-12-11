@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 ~$*
 .ipynb_checkpoints/
+
+# HealthBench raw data (60 MB): download from source, see README
+labeling/other benchmarks/code to clean healthbench/healthbench.jsonl

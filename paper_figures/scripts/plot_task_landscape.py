@@ -1,5 +1,5 @@
 """
-Figure: landscape of personal-health LLM benchmark task structures (showing which categories were observed in each benchmark).
+Figure (paper Fig. 3, task_landscape): landscape of personal-health LLM benchmark task structures (showing which categories were observed in each benchmark).
 
 Reads the task counts per benchmark (data/task_count.csv) and renders one
 two-panel figure:

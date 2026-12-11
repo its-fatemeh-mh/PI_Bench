@@ -1,5 +1,6 @@
 """
-Figure: mapping-dimension coverage across personal-health LLM benchmarks.
+Figure: mapping-dimension coverage across personal-health LLM benchmarks
+(paper Fig. 4B scope_mapping, Fig. 5B correlation_mapping, Fig. 6B comparison_mapping).
 
 A standalone dot matrix styled to match Panel B of task_landscape.py exactly:
 same accent, same marker size, same type sizes, and - critically - the same
@@ -16,9 +17,9 @@ or whichever CSV is passed with --data.
 
 Usage:
     conda activate pi-visual
-    python scripts/plot_mapping.py     # scope_mapping.csv 
-    python scripts/plot_mapping.py --data data/correlation_mapping.csv 
-    python scripts/plot_mapping.py --data data/comparison_mapping.csv
+    python scripts/plot_mapping.py     # scope_mapping.csv       (Fig. 4)
+    python scripts/plot_mapping.py --data data/correlation_mapping.csv   # (Fig. 5)
+    python scripts/plot_mapping.py --data data/comparison_mapping.csv    # (Fig. 6)
 Outputs (named after the CSV, unless --stem is given):
     figures/<stem>.pdf   (vector, for \\includegraphics)
     figures/<stem>.png   (400 dpi preview)
